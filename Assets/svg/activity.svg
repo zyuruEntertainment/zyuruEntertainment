@@ -4039,12 +4039,24 @@
     
       <g>
         <rect x="650" y="61" width="10" height="10"
-              rx="2" fill="#161b22" opacity="0">
-          <title>2026-11-30: 0 contributions</title>
+              rx="2" fill="#006d32" opacity="0">
+          <title>2026-11-30: 10 contributions</title>
           <animate attributeName="opacity"
             values="0;1;1;0;0"
             keyTimes="0;.12;.60;.72;1"
             dur="8s" begin="4.044s"
+            repeatCount="indefinite"/>
+        </rect>
+      </g>
+    
+      <g>
+        <rect x="650" y="74" width="10" height="10"
+              rx="2" fill="#006d32" opacity="0">
+          <title>2026-12-01: 8 contributions</title>
+          <animate attributeName="opacity"
+            values="0;1;1;0;0"
+            keyTimes="0;.12;.60;.72;1"
+            dur="8s" begin="4.056s"
             repeatCount="indefinite"/>
         </rect>
       </g>
@@ -7245,11 +7257,163 @@
                   repeatCount="indefinite"/>
               </circle>
             
+              <circle cx="655" cy="66"
+                      r="1.6" fill="#006d32" opacity="0">
+                <animate attributeName="opacity"
+                  values="0;0;1;0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.044s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cx"
+                  values="655;655;643;637.0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.044s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cy"
+                  values="66;66;56;51.0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.044s"
+                  repeatCount="indefinite"/>
+              </circle>
+            
+              <circle cx="655" cy="66"
+                      r="1.6" fill="#006d32" opacity="0">
+                <animate attributeName="opacity"
+                  values="0;0;1;0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.044s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cx"
+                  values="655;655;668;674.5"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.044s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cy"
+                  values="66;66;58;54.0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.044s"
+                  repeatCount="indefinite"/>
+              </circle>
+            
+              <circle cx="655" cy="66"
+                      r="1.6" fill="#006d32" opacity="0">
+                <animate attributeName="opacity"
+                  values="0;0;1;0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.044s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cx"
+                  values="655;655;646;641.5"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.044s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cy"
+                  values="66;66;79;85.5"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.044s"
+                  repeatCount="indefinite"/>
+              </circle>
+            
+              <circle cx="655" cy="66"
+                      r="1.6" fill="#006d32" opacity="0">
+                <animate attributeName="opacity"
+                  values="0;0;1;0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.044s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cx"
+                  values="655;655;667;673.0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.044s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cy"
+                  values="66;66;78;84.0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.044s"
+                  repeatCount="indefinite"/>
+              </circle>
+            
+              <circle cx="655" cy="79"
+                      r="1.6" fill="#006d32" opacity="0">
+                <animate attributeName="opacity"
+                  values="0;0;1;0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.056s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cx"
+                  values="655;655;643;637.0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.056s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cy"
+                  values="79;79;69;64.0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.056s"
+                  repeatCount="indefinite"/>
+              </circle>
+            
+              <circle cx="655" cy="79"
+                      r="1.6" fill="#006d32" opacity="0">
+                <animate attributeName="opacity"
+                  values="0;0;1;0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.056s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cx"
+                  values="655;655;668;674.5"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.056s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cy"
+                  values="79;79;71;67.0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.056s"
+                  repeatCount="indefinite"/>
+              </circle>
+            
+              <circle cx="655" cy="79"
+                      r="1.6" fill="#006d32" opacity="0">
+                <animate attributeName="opacity"
+                  values="0;0;1;0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.056s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cx"
+                  values="655;655;646;641.5"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.056s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cy"
+                  values="79;79;92;98.5"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.056s"
+                  repeatCount="indefinite"/>
+              </circle>
+            
+              <circle cx="655" cy="79"
+                      r="1.6" fill="#006d32" opacity="0">
+                <animate attributeName="opacity"
+                  values="0;0;1;0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.056s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cx"
+                  values="655;655;667;673.0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.056s"
+                  repeatCount="indefinite"/>
+                <animate attributeName="cy"
+                  values="79;79;91;97.0"
+                  keyTimes="0;.60;.65;1"
+                  dur="8s" begin="4.056s"
+                  repeatCount="indefinite"/>
+              </circle>
+            
   </g>
 
   <text x="26" y="169" fill="#8b949e"
         font-family="monospace" font-size="10">
-    YEAR TO DATE · UPDATED 2026-11-30
+    YEAR TO DATE · UPDATED 2026-12-01
   </text>
 
   <text x="663" y="169" fill="#39d353"
