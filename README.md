@@ -69,12 +69,6 @@ i prefer knowing why something works instead of simply copying a solution. mista
     </td>
   </tr>
 </table>
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/zyuruEntertainment/zyuruEntertainment/main/Assets/svg/activity.svg"
-    alt="GitHub Contribution Activity"
-    width="100%"
-  />
 
 ---
 
@@ -87,15 +81,3 @@ i prefer knowing why something works instead of simply copying a solution. mista
 </p>
 
 ---
-
-## my website
-
-<p align="center">
-  <a href="https://zyuru.my.id">
-    <img src="https://img.shields.io/badge/visit%20my%20website-zyuru.my.id-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my website">
-  </a>
-</p>
-
-<p align="center">
-  explore my portfolio, projects, experiments, and things i've been building.
-</p>
